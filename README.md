@@ -41,6 +41,7 @@
 
 | Project | Contribution | Status |
 |---|---|---|
+| [**stablyai/orca**](https://github.com/stablyai/orca) | [Register the requested scope when signing in to an MCP app, fixing `invalid_scope` sign-in failures](https://github.com/stablyai/orca/pull/57810) | ✅ Merged |
 | [**tektoncd/results**](https://github.com/tektoncd/results) | [Made the watcher's informer resync period configurable (`-resync_period`)](https://github.com/tektoncd/results/pull/1523) | ✅ Merged |
 | [**klboke/kkRepo**](https://github.com/klboke/kkRepo) | [Resizable tree/detail split pane](https://github.com/klboke/kkRepo/pull/379) | ✅ Merged |
 | [**klboke/kkRepo**](https://github.com/klboke/kkRepo) | [Explain the empty Upload page instead of silently redirecting](https://github.com/klboke/kkRepo/pull/382) | ✅ Merged |
